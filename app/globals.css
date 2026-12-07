@@ -361,7 +361,7 @@ a {
   overflow: hidden;
   min-height: 380px;
 }
-.dot-grid {
+/* .dot-grid {
   position: absolute;
   width: 140px;
   height: 70px;
@@ -373,7 +373,7 @@ a {
   );
   background-size: 14px 14px;
   pointer-events: none;
-}
+} */
 .tech-card {
   background-color: #ffffff;
   border-radius: 12px;
@@ -638,6 +638,16 @@ footer a:hover {
     width: 48%;
     min-width: 48%;
     padding: 18px;
+  }
+  .col-stagger-1,
+  .col-stagger-2,
+  .col-stagger-3,
+  .col-stagger-4,
+  .col-stagger-5,
+  .col-stagger-6,
+  .col-stagger-7,
+  .col-stagger-8 {
+    margin-top: auto;
   }
 }
 @media (max-width: 768px) {
