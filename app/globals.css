@@ -213,16 +213,21 @@ a {
     box-shadow 0.35s ease,
     background 0.35s ease,
     color 0.35s ease;
+  border-color: var(--border-soft);
 }
 .service-card:hover {
   transform: translateY(-8px);
   box-shadow: 0 18px 40px rgba(12, 117, 135, 0.14);
   background: linear-gradient(135deg, #094754 0%, #0d5f6e 100%);
-  color: #ffffff;
+  /* color: #ffffff; */
   border-color: transparent;
+  background: #eaf4f5;
+  border-color: var(--primary-teal-light);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px #0c758714;
 }
 .service-card:hover .text-muted-custom {
-  color: #c9e4e9 !important;
+  /* color: #c9e4e9 !important; */
 }
 .icon-box-sq {
   width: 54px;
@@ -241,7 +246,7 @@ a {
 }
 .service-card:hover .icon-box-sq {
   background-color: rgba(255, 255, 255, 0.15);
-  color: #ffffff;
+  /* color: #ffffff; */
 }
 .platinum-badge-text {
   font-size: 0.75rem;
@@ -281,6 +286,14 @@ a {
   border-radius: 9999px;
   z-index: 2;
   transition: opacity var(--transition-fast);
+}
+.dotted-line {
+  border-left: 2px dashed #fff;
+  height: 205px;
+  position: absolute;
+  top: 40px;
+  left: 36px;
+  z-index: 1;
 }
 .process-card .caption-bar {
   position: relative;
@@ -943,4 +956,18 @@ footer a:hover {
     right: auto;
     width: 35px;
   }
+}
+/**/
+.fullpage-container {
+  height: 100vh;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+}
+.fullpage-section {
+  min-height: 100vh;
+  height: auto;
+  scroll-snap-align: start;
+}
+.hero-section {
+  min-height: calc(100vh - 70px);
 }
